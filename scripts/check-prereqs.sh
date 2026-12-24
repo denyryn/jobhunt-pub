@@ -16,7 +16,7 @@ check pdfinfo "poppler"
 check pdftotext "poppler"
 check git "git"
 
-if fc-list 2>/dev/null | grep -qi ':Arial'; then
+if fc-list 2>/dev/null | grep -qi 'Arial'; then
   echo "ok      font Arial"
 else
   echo "MISSING font Arial (ttf-ms-fonts, or change \\setmainfont in the template)"
