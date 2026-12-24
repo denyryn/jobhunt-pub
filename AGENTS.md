@@ -100,7 +100,7 @@ When there is a natural opening (a recruiter reply, a follow-up window coming du
 ### Master ATS Resume (`resume-ats/`)
 
 - Compile with `xelatex` (uses `fontspec`; requires `texlive-xetex` and the fonts in the template)
-- Keep to the agreed page limit (default: 2 pages max, Letter size)
+- Page limit: **1 page is the hard default**. Allow 2 pages only when the real content reasonably needs it, and never exceed 2 pages (Letter size)
 - Single-column, no graphics, machine-parseable
 - Keep `glyphtounicode` guarded for XeTeX and `\pdfgentounicode` enabled for ATS text encoding
 - Clean aux files and recompile after edits
@@ -113,6 +113,7 @@ When there is a natural opening (a recruiter reply, a follow-up window coming du
 
 ### Both CVs
 
+- **Page limit:** 1 page is the hard default. Allow 2 pages only when the real content reasonably needs it. Never exceed 2 pages.
 - **No em-dashes (—) in body text.** Use comma, colon, period, or parentheses instead. Em-dashes in headings and structural markers (file titles, section headers, date labels, role lines) are fine.
 - **Audit every CV/email/flyer edit with the `no-ai-slop` skill before delivering.** Fix what it flags: binary contrasts, colon reveals, importance puffery, summary-recap endings, and cringe one-liners or fake-profound kickers. Keep bullet prose plain and factual.
 
@@ -142,7 +143,7 @@ Fill this table with the candidate's real facts before applying anywhere.
 ### Add a new experience or project
 - **Master resume:** Add a new entry block
 - **`core/FULL_CONTENT.md`:** Add the corresponding section
-- **Compile and verify** the page limit still holds
+- **Compile and verify** it still fits the page limit (1 page default, 2 max if reasonable)
 
 ### Tailor for a specific role
 - Copy the master `.tex` into the company folder with the role-based filename
@@ -154,7 +155,7 @@ Fill this table with the candidate's real facts before applying anywhere.
 
 ## What NOT to Do
 
-- Don't change page size or margins without checking the PDF still fits the page limit
+- Don't change page size or margins without checking the PDF still fits the page limit (1 page default, 2 max if reasonable)
 - Don't add frameworks or libraries that weren't actually used
 - Don't inflate tenure, contribution percentages, or proficiency ratings
 - Don't edit `core/FULL_CONTENT.md` without also updating the resume and vice versa

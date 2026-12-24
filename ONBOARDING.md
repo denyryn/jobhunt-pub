@@ -45,7 +45,7 @@ xelatex -interaction=nonstopmode Your_Name_<Target_Role>.tex
 pdfinfo Your_Name_<Target_Role>.pdf | grep Pages
 ```
 
-Update the filename references in `AGENTS.md` if you rename the template. Update the **Key Facts** table in `AGENTS.md` with your real facts.
+Update the filename references in `AGENTS.md` if you rename the template. Update the **Key Facts** table in `AGENTS.md` with your real facts. Keep the resume to 1 page by default; 2 pages only when the real content reasonably needs it (hard max 2).
 
 ## 4. Set up tracking
 
