@@ -1,0 +1,141 @@
+# AGENTS.md — Job Hunt Project Guide
+
+> Rules for AI agents working on job application materials in this repo.
+
+---
+
+## Project Structure
+
+```
+.
+├── AGENTS.md                       # This file
+├── full-content.md                 # Master CV reference (read first)
+├── tracking.md                     # Application status tracker
+├── docs/                           # Strategy and analysis notes
+│   └── STRATEGY.md                 # Application strategy
+├── emails/                         # Per-company application folders
+│   ├── README.md                   # Structure guide
+│   └── <Company> - <Year>/
+│       ├── flyer.md                # Job posting + company research
+│       ├── emails.md               # Email thread with recruiter
+│       └── polished-cv/            # Tailored CV for this role
+└── resume-ats/                     # Master ATS resume (LaTeX, Letter)
+    └── Your_Name_Resume.tex        # ATS-optimized content
+```
+
+---
+
+## ⚠️ Hard Rule — No Fabrication
+
+**It's OK to:**
+- Rephrase bullets for impact
+- Reorder skills to match a job description
+- Emphasize different parts of experience for different roles
+- Remove irrelevant items per role
+
+**It's NOT OK to:**
+- Add frameworks, languages, or tools not actually used
+- Add certifications, education, or tenure not actually held
+- Change dates, companies, or titles
+
+### Tech stacks per project are GROUND TRUTH
+
+Each experience entry in `full-content.md` lists exact tech stacks per project. They are NOT interchangeable. Do not assign a stack from one project to another, add databases or frameworks a project did not use, or swap one backend for another.
+
+When in doubt, check `full-content.md`. If it's not there, don't include it.
+
+---
+
+## Prerequisites
+
+- **Email MCP (optional):** the `email` MCP server configured with a sending account (`email.list_accounts` returns an account, write tools such as `email.send_email` enabled). Required only to send approved application emails.
+- **LaTeX:** XeLaTeX toolchain (`texlive-basic`, `texlive-latexextra`, `texlive-fontsextra`, `texlive-langenglish`, `texlive-xetex`) plus `adobe-source-serif-fonts` and Arial (`ttf-ms-fonts`) for `fontspec`.
+- **PDF inspection:** `poppler` (`pdfinfo`, `pdftotext`) to verify page count and ATS-readable text.
+- **Skills:** `no-ai-slop` (mandatory audit before delivering any CV, email, or flyer).
+
+---
+
+## Flyer to Application Workflow
+
+When the user shares a job flyer:
+
+1. Research the company; read `full-content.md`, `tracking.md`, and the master ATS CV.
+2. Create `emails/<Company> - <Year>/` with `flyer.md`, the tailored CV (`polished-cv/<Name>_<Role_Name>_<Company>.tex` and compiled `.pdf`), and `emails.md`; add a row to `tracking.md`.
+3. If the flyer lists an email address, draft the application email in `emails.md`. Then **show the full email body in the session chat** (To, Subject, body, attachment) and **ask the user whether to send it via the email MCP**.
+4. Send only after explicit user approval, attaching the tailored PDF. Afterwards update `emails.md` and the `tracking.md` status.
+5. If the flyer has no email address (website, DM, WhatsApp, form), do not send through the email MCP; show the application text if useful and explain how to submit.
+
+---
+
+## First Steps (always)
+
+1. **Read `full-content.md`** — contains the candidate's complete CV facts
+2. **Read `tracking.md`** — check application status and follow-ups due
+3. **Read the master resume in `resume-ats/`** before modifying
+4. **Compile after every edit** to verify the PDF still fits its target length
+
+---
+
+## Editing Rules
+
+### Master ATS Resume (`resume-ats/`)
+
+- Compile with `xelatex` (uses `fontspec`; requires `texlive-xetex` and the fonts in the template)
+- Keep to the agreed page limit (default: 2 pages max, Letter size)
+- Single-column, no graphics, machine-parseable
+- Keep `glyphtounicode` guarded for XeTeX and `\pdfgentounicode` enabled for ATS text encoding
+- Clean aux files and recompile after edits
+
+### Per-company CV files (`emails/<Company> - <Year>/polished-cv/`)
+
+- Named `<Name>_<Role_Name>_<Company>.tex` and `.pdf` (spaces in role/company names become underscores)
+- `.tex` and `.pdf` share the same basename
+- Compile with `xelatex -interaction=nonstopmode <Name>_<Role_Name>_<Company>.tex`
+
+### Both CVs
+
+- **No em-dashes (—) in body text.** Use comma, colon, period, or parentheses instead. Em-dashes in headings and structural markers (file titles, section headers, date labels, role lines) are fine.
+- **Audit every CV/email/flyer edit with the `no-ai-slop` skill before delivering.** Fix what it flags: binary contrasts, colon reveals, importance puffery, summary-recap endings, and cringe one-liners or fake-profound kickers. Keep bullet prose plain and factual.
+
+---
+
+## Key Facts
+
+Fill this table with the candidate's real facts before applying anywhere.
+
+| Fact | Value |
+|---|---|
+| Years of experience | `<years>` |
+| Location | `<city, country>` |
+| Education | `<degree, institution, GPA>` |
+| Core project / stack | `<project> — <stack>` |
+| Applications sent | `<count>` (see `tracking.md`) |
+
+---
+
+## Common Tasks
+
+### Add/remove a skill
+- **Master resume:** Update the Technical Skills section
+- **`full-content.md`:** Update both the table and ratings sections
+- **Compile** after changes
+
+### Add a new experience or project
+- **Master resume:** Add a new entry block
+- **`full-content.md`:** Add the corresponding section
+- **Compile and verify** the page limit still holds
+
+### Tailor for a specific role
+- Copy the master `.tex` into the company folder with the role-based filename
+- Mention the role more prominently
+- Reorder or rephrase skills/bullets to match job description keywords
+- Do NOT change factual content (dates, companies, titles)
+
+---
+
+## What NOT to Do
+
+- Don't change page size or margins without checking the PDF still fits the page limit
+- Don't add frameworks or libraries that weren't actually used
+- Don't inflate tenure, contribution percentages, or proficiency ratings
+- Don't edit `full-content.md` without also updating the resume and vice versa

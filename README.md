@@ -1,0 +1,48 @@
+# Job Hunt Workspace Template
+
+A lightweight, AI-agent-friendly setup for running a job search from plain Markdown and LaTeX: one master CV reference, an application tracker, per-company application folders, and a tailored ATS resume.
+
+## What's inside
+
+```
+.
+├── AGENTS.md              # Rules for AI agents working in this repo
+├── full-content.md        # Master CV facts (single source of truth)
+├── tracking.md            # Application tracker
+├── docs/
+│   └── STRATEGY.md        # Application and outreach strategy
+├── emails/
+│   ├── README.md          # Per-company folder conventions
+│   └── <Company> - <Year>/
+│       ├── flyer.md       # Job posting + company research
+│       ├── emails.md      # Recruiter email thread / draft
+│       └── polished-cv/   # Tailored CV (LaTeX + PDF)
+└── resume-ats/
+    └── Your_Name_Resume.tex   # Master ATS resume
+```
+
+## Quick start
+
+1. Fill in `full-content.md` with your real experience, skills, education, projects, and certifications. Do not add anything you cannot back up.
+2. Copy `resume-ats/Your_Name_Resume.tex` to a name that matches your field, replace the placeholders, and compile.
+3. Update `tracking.md` as you apply.
+4. Give an AI agent a job flyer together with `AGENTS.md`; it prepares the company folder, tailored CV, and draft email.
+
+## Prerequisites
+
+- **LaTeX:** XeLaTeX toolchain (`texlive-basic`, `texlive-latexextra`, `texlive-fontsextra`, `texlive-langenglish`, `texlive-xetex`) plus the fonts referenced in the resume (`adobe-source-serif-fonts` and `ttf-ms-fonts` for Arial, or change the font).
+- **PDF inspection:** `poppler` (`pdfinfo`, `pdftotext`) to check page count and ATS-readable text.
+- **Agent skills:** a plain-writing audit skill such as `no-ai-slop` before delivering CVs, emails, or flyers.
+- **Optional email MCP:** an email MCP server with a configured sending account if you want the agent to send approved application emails.
+
+## Compile the ATS resume
+
+```bash
+cd resume-ats
+xelatex -interaction=nonstopmode Your_Name_Resume.tex
+pdfinfo Your_Name_Resume.pdf | grep Pages
+```
+
+## Privacy
+
+This template intentionally contains no real personal data. Keep `full-content.md`, generated CVs, and `emails/` private in your own copy.
