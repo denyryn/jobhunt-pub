@@ -27,7 +27,7 @@ Optional: an email MCP server with a sending account if you want the agent to se
 
 ## 2. Fill your master CV facts
 
-Replace every `<...>` placeholder in `full-content.md` with your real details:
+Replace every `<...>` placeholder in `core/FULL_CONTENT.md` with your real details:
 
 - Contact and target roles
 - Work experience, with the exact tech stack per project (this file is the ground truth; agents must not invent stacks)
@@ -49,7 +49,7 @@ Update the filename references in `AGENTS.md` if you rename the template. Update
 
 ## 4. Set up tracking
 
-`tracking.md` is ready to use; add a row for every application. You can delete the example row.
+`core/TRACKING.md` is ready to use; add a row for every application. You can delete the example row.
 
 ## 5. Optional: email MCP
 
@@ -60,9 +60,9 @@ If your agent has an email MCP server ([codefuturist/email-mcp](https://github.c
 Share a job flyer with the agent. It will:
 
 1. Research the company and create `emails/<Company> - <Year>/` with `flyer.md`, a tailored CV (`polished-cv/<Name>_<Role_Name>_<Company>.tex` + `.pdf`), and `emails.md`
-2. Add a row to `tracking.md`
+2. Add a row to `core/TRACKING.md`
 3. Show the draft email in chat and ask whether to send it
 
 ## Privacy reminder
 
-Keep your filled repo private: `full-content.md`, CV PDFs, and `emails/` contain personal data. This upstream template is public and sanitized; push your changes to your own private repo.
+Keep your filled repo private: `core/FULL_CONTENT.md`, CV PDFs, and `emails/` contain personal data. This upstream template is public and sanitized; push your changes to your own private repo.

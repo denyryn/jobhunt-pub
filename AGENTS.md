@@ -9,8 +9,9 @@
 ```
 .
 ├── AGENTS.md                       # This file
-├── full-content.md                 # Master CV reference (read first)
-├── tracking.md                     # Application status tracker
+├── core/
+│   ├── FULL_CONTENT.md             # Master CV reference (read first)
+│   └── TRACKING.md                 # Application status tracker
 ├── docs/                           # Strategy and analysis notes
 │   └── STRATEGY.md                 # Application strategy
 ├── emails/                         # Per-company application folders
@@ -27,10 +28,10 @@
 
 ## Onboarding (fresh clone)
 
-If `full-content.md` still contains placeholders (e.g. `<Full Name>`), the repo is not set up yet. Before doing any application work:
+If `core/FULL_CONTENT.md` still contains placeholders (e.g. `<Full Name>`), the repo is not set up yet. Before doing any application work:
 
 1. Run an onboarding interview with the user: contact details, target roles, work history with the exact tech stack per project, projects, education, certifications. Ask in one batch, never invent facts, and leave unknowns as placeholders.
-2. Fill `full-content.md`, create the master resume from `resume-ats/Your_Name_Resume.tex` with the user's name and target role, and update the **Key Facts** table below.
+2. Fill `core/FULL_CONTENT.md`, create the master resume from `resume-ats/Your_Name_Resume.tex` with the user's name and target role, and update the **Key Facts** table below.
 3. Run `bash scripts/check-prereqs.sh`, compile the resume with `xelatex`, and verify the page count with `pdfinfo`.
 4. Ask whether an email MCP sending account is available and record the account name.
 5. Confirm the setup with the user before their first flyer.
@@ -52,9 +53,9 @@ If `full-content.md` still contains placeholders (e.g. `<Full Name>`), the repo 
 
 ### Tech stacks per project are GROUND TRUTH
 
-Each experience entry in `full-content.md` lists exact tech stacks per project. They are NOT interchangeable. Do not assign a stack from one project to another, add databases or frameworks a project did not use, or swap one backend for another.
+Each experience entry in `core/FULL_CONTENT.md` lists exact tech stacks per project. They are NOT interchangeable. Do not assign a stack from one project to another, add databases or frameworks a project did not use, or swap one backend for another.
 
-When in doubt, check `full-content.md`. If it's not there, don't include it.
+When in doubt, check `core/FULL_CONTENT.md`. If it's not there, don't include it.
 
 ---
 
@@ -71,18 +72,24 @@ When in doubt, check `full-content.md`. If it's not there, don't include it.
 
 When the user shares a job flyer:
 
-1. Research the company; read `full-content.md`, `tracking.md`, and the master ATS CV.
-2. Create `emails/<Company> - <Year>/` with `flyer.md`, the tailored CV (`polished-cv/<Name>_<Role_Name>_<Company>.tex` and compiled `.pdf`), and `emails.md`; add a row to `tracking.md`.
+1. Research the company; read `core/FULL_CONTENT.md`, `core/TRACKING.md`, and the master ATS CV.
+2. Create `emails/<Company> - <Year>/` with `flyer.md`, the tailored CV (`polished-cv/<Name>_<Role_Name>_<Company>.tex` and compiled `.pdf`), and `emails.md`; add a row to `core/TRACKING.md`.
 3. If the flyer lists an email address, draft the application email in `emails.md`. Then **show the full email body in the session chat** (To, Subject, body, attachment) and **ask the user whether to send it via the email MCP**.
-4. Send only after explicit user approval, attaching the tailored PDF. Afterwards update `emails.md` and the `tracking.md` status.
+4. Send only after explicit user approval, attaching the tailored PDF. Afterwards update `emails.md` and the `core/TRACKING.md` status.
 5. If the flyer has no email address (website, DM, WhatsApp, form), do not send through the email MCP; show the application text if useful and explain how to submit.
+
+---
+
+## Progress Check-ins
+
+When there is a natural opening (a recruiter reply, a follow-up window coming due, or the user returns to an existing application), ask the user how that application is progressing and update `core/TRACKING.md` with the latest status. Ask only when there is a real reason to; don't interrupt unrelated work.
 
 ---
 
 ## First Steps (always)
 
-1. **Read `full-content.md`** — contains the candidate's complete CV facts
-2. **Read `tracking.md`** — check application status and follow-ups due
+1. **Read `core/FULL_CONTENT.md`** — contains the candidate's complete CV facts
+2. **Read `core/TRACKING.md`** — check application status and follow-ups due
 3. **Read the master resume in `resume-ats/`** before modifying
 4. **Compile after every edit** to verify the PDF still fits its target length
 
@@ -121,7 +128,7 @@ Fill this table with the candidate's real facts before applying anywhere.
 | Location | `<city, country>` |
 | Education | `<degree, institution, GPA>` |
 | Core project / stack | `<project> — <stack>` |
-| Applications sent | `<count>` (see `tracking.md`) |
+| Applications sent | `<count>` (see `core/TRACKING.md`) |
 
 ---
 
@@ -129,12 +136,12 @@ Fill this table with the candidate's real facts before applying anywhere.
 
 ### Add/remove a skill
 - **Master resume:** Update the Technical Skills section
-- **`full-content.md`:** Update both the table and ratings sections
+- **`core/FULL_CONTENT.md`:** Update both the table and ratings sections
 - **Compile** after changes
 
 ### Add a new experience or project
 - **Master resume:** Add a new entry block
-- **`full-content.md`:** Add the corresponding section
+- **`core/FULL_CONTENT.md`:** Add the corresponding section
 - **Compile and verify** the page limit still holds
 
 ### Tailor for a specific role
@@ -150,4 +157,4 @@ Fill this table with the candidate's real facts before applying anywhere.
 - Don't change page size or margins without checking the PDF still fits the page limit
 - Don't add frameworks or libraries that weren't actually used
 - Don't inflate tenure, contribution percentages, or proficiency ratings
-- Don't edit `full-content.md` without also updating the resume and vice versa
+- Don't edit `core/FULL_CONTENT.md` without also updating the resume and vice versa

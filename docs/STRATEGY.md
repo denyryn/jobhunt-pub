@@ -82,7 +82,7 @@ Reference the original email, add one new reason you want the company, and do no
 ## Phase 6 — Pipeline Management
 
 - Keep quality high; limit applications per week if needed
-- Track every application in `tracking.md`, including follow-up dates and outcome
+- Track every application in `core/TRACKING.md`, including follow-up dates and outcome
 
 ---
 

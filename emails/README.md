@@ -35,7 +35,7 @@ xelatex -interaction=nonstopmode <Name>_<Role_Name>_<Company>.tex
 
 ## Agents — first steps
 
-1. Check `tracking.md` (parent dir) for overall status
+1. Check `../core/TRACKING.md` for overall status
 2. Check if `emails.md` has interview dates or follow-ups due
 3. Read `flyer.md` to understand the role
 4. Compare `polished-cv/<Name>_<Role_Name>_<Company>.tex` against the JD and tune keywords/bullets

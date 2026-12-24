@@ -7,8 +7,9 @@ A lightweight, AI-agent-friendly setup for running a job search from plain Markd
 ```
 .
 ├── AGENTS.md              # Rules for AI agents working in this repo
-├── full-content.md        # Master CV facts (single source of truth)
-├── tracking.md            # Application tracker
+├── core/
+│   ├── FULL_CONTENT.md    # Master CV facts (single source of truth)
+│   └── TRACKING.md        # Application tracker
 ├── docs/
 │   └── STRATEGY.md        # Application and outreach strategy
 ├── emails/
@@ -23,9 +24,9 @@ A lightweight, AI-agent-friendly setup for running a job search from plain Markd
 
 ## Quick start
 
-1. Fill in `full-content.md` with your real experience, skills, education, projects, and certifications. Do not add anything you cannot back up.
+1. Fill in `core/FULL_CONTENT.md` with your real experience, skills, education, projects, and certifications. Do not add anything you cannot back up.
 2. Copy `resume-ats/Your_Name_Resume.tex` to a name that matches your field, replace the placeholders, and compile.
-3. Update `tracking.md` as you apply.
+3. Update `core/TRACKING.md` as you apply.
 4. Give an AI agent a job flyer together with `AGENTS.md`; it prepares the company folder, tailored CV, and draft email.
 
 See [ONBOARDING.md](ONBOARDING.md) for the full first-run setup, or let your agent handle it by saying "onboarding".
@@ -49,4 +50,4 @@ pdfinfo Your_Name_Resume.pdf | grep Pages
 
 ## Privacy
 
-This template intentionally contains no real personal data. Keep `full-content.md`, generated CVs, and `emails/` private in your own copy.
+This template intentionally contains no real personal data. Keep `core/FULL_CONTENT.md`, generated CVs, and `emails/` private in your own copy.
