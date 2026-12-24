@@ -33,7 +33,7 @@ polished-cv/
 xelatex -interaction=nonstopmode <Name>_<Role_Name>_<Company>.tex
 ```
 
-**Attachment rule:** every application email must attach this tailored `polished-cv/<Name>_<Role_Name>_<Company>.pdf`. Never send without it, and never attach the master resume instead.
+**Attachment rule:** every application email must attach this tailored `polished-cv/<Name>_<Role_Name>_<Company>.pdf`. Never send without it, and never attach the master resume instead. If the flyer asks for a portfolio or other documents, include them too (or ask the user if a required file is missing).
 
 ## Agents — first steps
 
