@@ -16,7 +16,14 @@ sudo pacman -S --needed texlive-basic texlive-latexextra texlive-fontsextra texl
 paru -S ttf-ms-fonts
 ```
 
-Agent skills used by the workflow: `no-ai-slop` (mandatory audit) and `copywriting`. Optional: an email MCP server with a sending account if you want the agent to send application emails.
+Agent skills used by the workflow:
+
+```bash
+npx skills add https://github.com/petergyang/no-ai-slop --skill no-ai-slop
+npx skills add https://github.com/coreyhaines31/marketingskills --skill copywriting
+```
+
+Optional: an email MCP server with a sending account if you want the agent to send application emails. See [codefuturist/email-mcp](https://github.com/codefuturist/email-mcp).
 
 ## 2. Fill your master CV facts
 
@@ -46,7 +53,7 @@ Update the filename references in `AGENTS.md` if you rename the template. Update
 
 ## 5. Optional: email MCP
 
-If your agent has an email MCP server configured with a sending account, the workflow drafts application emails, shows the full body in chat, and asks for approval before sending. If you don't use it, delete the email sending steps from `AGENTS.md` or ignore them; emails stay as drafts in `emails/<Company> - <Year>/emails.md`.
+If your agent has an email MCP server ([codefuturist/email-mcp](https://github.com/codefuturist/email-mcp)) configured with a sending account, the workflow drafts application emails, shows the full body in chat, and asks for approval before sending. If you don't use it, delete the email sending steps from `AGENTS.md` or ignore them; emails stay as drafts in `emails/<Company> - <Year>/emails.md`.
 
 ## 6. First application
 

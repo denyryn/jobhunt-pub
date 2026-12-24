@@ -60,10 +60,10 @@ When in doubt, check `full-content.md`. If it's not there, don't include it.
 
 ## Prerequisites
 
-- **Email MCP (optional):** the `email` MCP server configured with a sending account (`email.list_accounts` returns an account, write tools such as `email.send_email` enabled). Required only to send approved application emails.
+- **Email MCP (optional):** the `email` MCP server ([codefuturist/email-mcp](https://github.com/codefuturist/email-mcp)) configured with a sending account (`email.list_accounts` returns an account, write tools such as `email.send_email` enabled). Required only to send approved application emails.
 - **LaTeX:** XeLaTeX toolchain (`texlive-basic`, `texlive-latexextra`, `texlive-fontsextra`, `texlive-langenglish`, `texlive-xetex`) plus `adobe-source-serif-fonts` and Arial (`ttf-ms-fonts`) for `fontspec`.
 - **PDF inspection:** `poppler` (`pdfinfo`, `pdftotext`) to verify page count and ATS-readable text.
-- **Skills:** `no-ai-slop` (mandatory audit before delivering any CV, email, or flyer), `copywriting` (writing guidance for outreach and application copy).
+- **Skills:** `no-ai-slop` (mandatory audit before delivering any CV, email, or flyer; `npx skills add https://github.com/petergyang/no-ai-slop --skill no-ai-slop`), `copywriting` (writing guidance for outreach and application copy; `npx skills add https://github.com/coreyhaines31/marketingskills --skill copywriting`).
 
 ---
 

@@ -35,7 +35,9 @@ See [ONBOARDING.md](ONBOARDING.md) for the full first-run setup, or let your age
 - **LaTeX:** XeLaTeX toolchain (`texlive-basic`, `texlive-latexextra`, `texlive-fontsextra`, `texlive-langenglish`, `texlive-xetex`) plus the fonts referenced in the resume (`adobe-source-serif-fonts` and `ttf-ms-fonts` for Arial, or change the font).
 - **PDF inspection:** `poppler` (`pdfinfo`, `pdftotext`) to check page count and ATS-readable text.
 - **Agent skills:** `no-ai-slop` (mandatory audit before delivering CVs, emails, or flyers) and `copywriting` (writing guidance for outreach and application copy).
-- **Optional email MCP:** an email MCP server with a configured sending account if you want the agent to send approved application emails.
+  - `npx skills add https://github.com/petergyang/no-ai-slop --skill no-ai-slop`
+  - `npx skills add https://github.com/coreyhaines31/marketingskills --skill copywriting`
+- **Optional email MCP:** `email-mcp` ([codefuturist/email-mcp](https://github.com/codefuturist/email-mcp)) with a configured sending account if you want the agent to send approved application emails.
 
 ## Compile the ATS resume
 
