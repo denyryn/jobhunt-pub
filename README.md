@@ -32,7 +32,7 @@ A lightweight, AI-agent-friendly setup for running a job search from plain Markd
 
 - **LaTeX:** XeLaTeX toolchain (`texlive-basic`, `texlive-latexextra`, `texlive-fontsextra`, `texlive-langenglish`, `texlive-xetex`) plus the fonts referenced in the resume (`adobe-source-serif-fonts` and `ttf-ms-fonts` for Arial, or change the font).
 - **PDF inspection:** `poppler` (`pdfinfo`, `pdftotext`) to check page count and ATS-readable text.
-- **Agent skills:** a plain-writing audit skill such as `no-ai-slop` before delivering CVs, emails, or flyers.
+- **Agent skills:** `no-ai-slop` (mandatory audit before delivering CVs, emails, or flyers) and `copywriting` (writing guidance for outreach and application copy).
 - **Optional email MCP:** an email MCP server with a configured sending account if you want the agent to send approved application emails.
 
 ## Compile the ATS resume
