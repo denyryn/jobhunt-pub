@@ -25,6 +25,18 @@
 
 ---
 
+## Onboarding (fresh clone)
+
+If `full-content.md` still contains placeholders (e.g. `<Full Name>`), the repo is not set up yet. Before doing any application work:
+
+1. Run an onboarding interview with the user: contact details, target roles, work history with the exact tech stack per project, projects, education, certifications. Ask in one batch, never invent facts, and leave unknowns as placeholders.
+2. Fill `full-content.md`, create the master resume from `resume-ats/Your_Name_Resume.tex` with the user's name and target role, and update the **Key Facts** table below.
+3. Run `bash scripts/check-prereqs.sh`, compile the resume with `xelatex`, and verify the page count with `pdfinfo`.
+4. Ask whether an email MCP sending account is available and record the account name.
+5. Confirm the setup with the user before their first flyer.
+
+---
+
 ## ⚠️ Hard Rule — No Fabrication
 
 **It's OK to:**

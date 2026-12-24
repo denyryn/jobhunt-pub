@@ -28,6 +28,8 @@ A lightweight, AI-agent-friendly setup for running a job search from plain Markd
 3. Update `tracking.md` as you apply.
 4. Give an AI agent a job flyer together with `AGENTS.md`; it prepares the company folder, tailored CV, and draft email.
 
+See [ONBOARDING.md](ONBOARDING.md) for the full first-run setup, or let your agent handle it by saying "onboarding".
+
 ## Prerequisites
 
 - **LaTeX:** XeLaTeX toolchain (`texlive-basic`, `texlive-latexextra`, `texlive-fontsextra`, `texlive-langenglish`, `texlive-xetex`) plus the fonts referenced in the resume (`adobe-source-serif-fonts` and `ttf-ms-fonts` for Arial, or change the font).
