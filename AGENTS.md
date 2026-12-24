@@ -75,8 +75,9 @@ When the user shares a job flyer:
 1. Research the company; read `core/FULL_CONTENT.md`, `core/TRACKING.md`, and the master ATS CV.
 2. Create `emails/<Company> - <Year>/` with `flyer.md`, the tailored CV (`polished-cv/<Name>_<Role_Name>_<Company>.tex` and compiled `.pdf`), and `emails.md`; add a row to `core/TRACKING.md`.
 3. If the flyer lists an email address, draft the application email in `emails.md`. Then **show the full email body in the session chat** (To, Subject, body, attachment) and **ask the user whether to send it via the email MCP**.
-4. Send only after explicit user approval, attaching the tailored PDF. Afterwards update `emails.md` and the `core/TRACKING.md` status.
-5. If the flyer has no email address (website, DM, WhatsApp, form), do not send through the email MCP; show the application text if useful and explain how to submit.
+4. **Always attach the tailored polished CV** (`polished-cv/<Name>_<Role_Name>_<Company>.pdf`) to every application email. Never send an application email without the CV, and never substitute the master resume for the tailored one. If the PDF is missing, compile it before sending.
+5. Send only after explicit user approval, attaching the tailored PDF. Afterwards update `emails.md` and the `core/TRACKING.md` status.
+6. If the flyer has no email address (website, DM, WhatsApp, form), do not send through the email MCP; show the application text if useful and explain how to submit.
 
 ---
 

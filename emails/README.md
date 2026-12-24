@@ -33,6 +33,8 @@ polished-cv/
 xelatex -interaction=nonstopmode <Name>_<Role_Name>_<Company>.tex
 ```
 
+**Attachment rule:** every application email must attach this tailored `polished-cv/<Name>_<Role_Name>_<Company>.pdf`. Never send without it, and never attach the master resume instead.
+
 ## Agents — first steps
 
 1. Check `../core/TRACKING.md` for overall status
